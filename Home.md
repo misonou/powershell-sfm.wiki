@@ -4,6 +4,6 @@ SFM stands for single-file module, which ships PowerShell utilities in a single 
 
 ## Modules
 
-- [InvokeTestSuite.psm1](/misonou/powershell-sfm/wiki/InvokeTestSuite)
-- [TraceValue.psm1](/misonou/powershell-sfm/wiki/TraceValue)
-- [Transcript.psm1](/misonou/powershell-sfm/wiki/Transcript)
+- [InvokeTestSuite.psm1](/misonou/powershell-sfm/wiki/Module:-InvokeTestSuite)
+- [TraceValue.psm1](/misonou/powershell-sfm/wiki/Module:-TraceValue)
+- [Transcript.psm1](/misonou/powershell-sfm/wiki/Module:-Transcript)
